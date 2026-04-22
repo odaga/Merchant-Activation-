@@ -1,0 +1,179 @@
+{
+  "merchants": [
+    {
+      "id": "merchant-a",
+      "name": "Merchant A",
+      "status": "ACTIVE",
+      "supportEmail": "support@pilotpay.example",
+      "supportPhone": "+1-800-555-0110",
+      "updatedAt": "2026-04-22T08:00:00.000Z",
+      "tasks": [
+        {
+          "id": "profile-setup",
+          "title": "Profile Setup",
+          "description": "Add your business details, support contacts, and storefront basics.",
+          "status": "PENDING",
+          "attemptCount": 0,
+          "routeHistory": [],
+          "updatedAt": "2026-04-22T08:00:00.000Z"
+        },
+        {
+          "id": "bank-integration",
+          "title": "Bank Integration",
+          "description": "Connect your bank account to enable payouts.",
+          "status": "PENDING",
+          "attemptCount": 0,
+          "routeHistory": [],
+          "updatedAt": "2026-04-22T08:00:00.000Z"
+        },
+        {
+          "id": "identity-verification",
+          "title": "Identity Verification",
+          "description": "Verify your identity to complete activation.",
+          "status": "PENDING",
+          "attemptCount": 0,
+          "routeHistory": [],
+          "updatedAt": "2026-04-22T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "merchant-b",
+      "name": "Merchant B",
+      "status": "BLOCKED",
+      "supportEmail": "support@pilotpay.example",
+      "supportPhone": "+1-800-555-0110",
+      "updatedAt": "2026-04-22T18:11:23.322Z",
+      "tasks": [
+        {
+          "id": "profile-setup",
+          "title": "Profile Setup",
+          "description": "Add your business details, support contacts, and storefront basics.",
+          "status": "COMPLETED",
+          "attemptCount": 1,
+          "routeHistory": [
+            {
+              "route": "dashboard",
+              "at": "2026-04-22T07:15:00.000Z"
+            }
+          ],
+          "updatedAt": "2026-04-22T07:15:00.000Z"
+        },
+        {
+          "id": "bank-integration",
+          "title": "Bank Integration",
+          "description": "Connect your bank account to enable payouts.",
+          "status": "COMPLETED",
+          "attemptCount": 2,
+          "routeHistory": [
+            {
+              "route": "bank-link",
+              "at": "2026-04-22T07:20:00.000Z"
+            }
+          ],
+          "updatedAt": "2026-04-22T07:25:00.000Z"
+        },
+        {
+          "id": "identity-verification",
+          "title": "Identity Verification",
+          "description": "Verify your identity to complete activation.",
+          "status": "FAILED",
+          "attemptCount": 4,
+          "routeHistory": [
+            {
+              "route": "identity-start",
+              "at": "2026-04-22T07:30:00.000Z"
+            },
+            {
+              "route": "identity-upload",
+              "at": "2026-04-22T07:32:00.000Z"
+            },
+            {
+              "route": "identity-check",
+              "at": "2026-04-22T18:10:05.434Z"
+            }
+          ],
+          "updatedAt": "2026-04-22T18:11:23.320Z"
+        }
+      ]
+    },
+    {
+      "id": "merchant-c",
+      "name": "Merchant C",
+      "status": "ACTIVATED",
+      "supportEmail": "support@pilotpay.example",
+      "supportPhone": "+1-800-555-0110",
+      "updatedAt": "2026-04-22T07:00:00.000Z",
+      "tasks": [
+        {
+          "id": "profile-setup",
+          "title": "Profile Setup",
+          "description": "Add your business details, support contacts, and storefront basics.",
+          "status": "COMPLETED",
+          "attemptCount": 1,
+          "routeHistory": [
+            {
+              "route": "dashboard",
+              "at": "2026-04-22T06:00:00.000Z"
+            }
+          ],
+          "updatedAt": "2026-04-22T06:10:00.000Z"
+        },
+        {
+          "id": "bank-integration",
+          "title": "Bank Integration",
+          "description": "Connect your bank account to enable payouts.",
+          "status": "COMPLETED",
+          "attemptCount": 1,
+          "routeHistory": [
+            {
+              "route": "bank-link",
+              "at": "2026-04-22T06:15:00.000Z"
+            }
+          ],
+          "updatedAt": "2026-04-22T06:20:00.000Z"
+        },
+        {
+          "id": "identity-verification",
+          "title": "Identity Verification",
+          "description": "Verify your identity to complete activation.",
+          "status": "COMPLETED",
+          "attemptCount": 1,
+          "routeHistory": [
+            {
+              "route": "identity-review",
+              "at": "2026-04-22T06:25:00.000Z"
+            }
+          ],
+          "updatedAt": "2026-04-22T06:30:00.000Z"
+        }
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-1776881483322",
+      "merchantId": "merchant-b",
+      "merchantName": "Merchant B",
+      "taskId": "identity-verification",
+      "taskTitle": "Identity Verification",
+      "attemptCount": 4,
+      "routeHistory": [
+        {
+          "route": "identity-start",
+          "at": "2026-04-22T07:30:00.000Z"
+        },
+        {
+          "route": "identity-upload",
+          "at": "2026-04-22T07:32:00.000Z"
+        },
+        {
+          "route": "identity-check",
+          "at": "2026-04-22T18:10:05.434Z"
+        }
+      ],
+      "timestamp": "2026-04-22T18:11:23.224Z",
+      "status": "OPEN"
+    }
+  ]
+}
