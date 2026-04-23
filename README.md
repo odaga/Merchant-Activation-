@@ -14,6 +14,7 @@ State-driven onboarding pilot for merchant activation with a merchant-facing tas
 
 ```text
 /Users/joshuaodaga/Desktop/merchant
+├── Merchant_Activation_Strategy_Presentation.pdf
 ├── public/
 │   ├── index.html
 │   ├── admin.html
@@ -56,6 +57,12 @@ Once the server is running, open:
 
 - Merchant dashboard: [http://127.0.0.1:3000/](http://127.0.0.1:3000/)
 - Admin visibility dashboard: [http://127.0.0.1:3000/admin.html](http://127.0.0.1:3000/admin.html)
+
+## Product Delivery Presentation
+
+The Product delivery presentation for this prototype is stored in the project root:
+
+- [Merchant_Activation_Strategy_Presentation.pdf](./Merchant_Activation_Strategy_Presentation.pdf)
 
 ## Demo Data
 
