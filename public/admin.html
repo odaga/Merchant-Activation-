@@ -5,38 +5,67 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Merchant Visibility Dashboard</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              base: {
+                950: "#0b1320",
+                900: "#111c2d",
+                800: "#1b2b40",
+                700: "#31465f",
+                200: "#d6deea",
+                100: "#edf2f7"
+              },
+              brand: {
+                500: "#0f8b8d",
+                400: "#18b7b9",
+                300: "#67d7d8",
+                100: "#d9f7f7"
+              },
+              accent: {
+                500: "#f59e0b",
+                400: "#fbbf24",
+                100: "#fef3c7"
+              }
+            }
+          }
+        }
+      };
+    </script>
   </head>
-  <body class="min-h-screen bg-slate-950 text-slate-100">
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(8,145,178,0.25),transparent_35%),linear-gradient(160deg,#020617,#111827_45%,#0f172a)]"></div>
+  <body class="min-h-screen bg-base-950 text-base-100">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(24,183,185,0.14),transparent_35%),linear-gradient(160deg,#0b1320,#111c2d_48%,#1b2b40)]"></div>
     <main class="relative mx-auto max-w-7xl px-4 py-8 md:px-8">
-      <header class="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-2xl backdrop-blur">
+      <header class="rounded-3xl border border-base-700/60 bg-base-900/85 p-6 shadow-2xl backdrop-blur">
         <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
-            <p class="text-sm uppercase tracking-[0.3em] text-cyan-200/80">Internal Visibility</p>
+            <p class="text-sm uppercase tracking-[0.3em] text-brand-300/85">Internal Visibility</p>
             <h1 class="mt-2 text-3xl font-semibold md:text-4xl">Merchant Activation Operations View</h1>
-            <p class="mt-3 max-w-2xl text-sm text-slate-300 md:text-base">
+            <p class="mt-3 max-w-2xl text-sm text-base-200/80 md:text-base">
               Monitor task age, blocked merchants, and stuck alerts generated from the merchant-facing onboarding flow.
             </p>
           </div>
-          <button id="refresh-btn" class="rounded-2xl border border-cyan-400/30 bg-cyan-400/10 px-4 py-3 text-sm font-medium text-cyan-100 transition hover:bg-cyan-400/20">
+          <button id="refresh-btn" class="rounded-2xl border border-brand-400/30 bg-brand-400/12 px-4 py-3 text-sm font-medium text-brand-100 transition hover:bg-brand-400/20">
             Refresh Visibility
           </button>
         </div>
       </header>
 
       <section class="mt-8 grid gap-6 xl:grid-cols-[1.4fr_0.8fr]">
-        <div class="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-xl backdrop-blur">
+        <div class="rounded-3xl border border-base-700/60 bg-base-900/85 p-6 shadow-xl backdrop-blur">
           <div class="mb-4 flex items-center justify-between">
             <h2 class="text-xl font-semibold">Merchant States</h2>
-            <p id="generated-at" class="text-sm text-slate-400">Loading...</p>
+            <p id="generated-at" class="text-sm text-base-200/65">Loading...</p>
           </div>
           <div id="admin-merchant-list" class="grid gap-4"></div>
         </div>
 
-        <aside class="rounded-3xl border border-white/10 bg-slate-900/70 p-6 shadow-xl">
+        <aside class="rounded-3xl border border-base-700/60 bg-base-900/85 p-6 shadow-xl">
           <div class="mb-4">
             <h2 class="text-xl font-semibold">Open Stuck Alerts</h2>
-            <p id="stale-threshold" class="mt-2 text-sm text-slate-400">Loading threshold...</p>
+            <p id="stale-threshold" class="mt-2 text-sm text-base-200/65">Loading threshold...</p>
           </div>
           <div id="alerts-list" class="grid gap-4"></div>
         </aside>
